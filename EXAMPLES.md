@@ -143,6 +143,8 @@ const CallApiButton = () => {
 };
 ```
 
+If you create your own `Auth0Client` and pass it with the `client` prop (see [Use Auth0 outside of React](#use-auth0-outside-of-react)), import `NetworkError` and `TimeoutError` from `@auth0/auth0-spa-js` instead. auth0-react bundles its own copy of auth0-spa-js, so its classes won't match errors from your client.
+
 If the login callback fails this way, the `error` from `useAuth0()` is a `NetworkError` or `TimeoutError`. The login can't be retried, so start a new one once the network is back.
 
 ## Use Auth0 outside of React
