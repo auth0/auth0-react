@@ -117,6 +117,7 @@ export const ResponseType = actual.ResponseType;
 export const RefreshTokenMode = actual.RefreshTokenMode;
 export const InvalidConfigurationError = actual.InvalidConfigurationError;
 export const MissingScopesError = actual.MissingScopesError;
+export const NetworkError = actual.NetworkError;
 
 export const MfaError = actual.MfaError;
 export const MfaListAuthenticatorsError = actual.MfaListAuthenticatorsError;
