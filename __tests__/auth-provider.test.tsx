@@ -8,7 +8,12 @@ import '@testing-library/jest-dom';
 import { act, render, renderHook, screen, waitFor } from '@testing-library/react';
 import React, { StrictMode, useContext } from 'react';
 import pkg from '../package.json';
-import { Auth0Provider, Auth0ProviderOptions, useAuth0 } from '../src';
+import {
+  Auth0Provider,
+  Auth0ProviderOptions,
+  NetworkError,
+  useAuth0,
+} from '../src';
 import Auth0Context, {
   Auth0ContextInterface,
   initialContext,
@@ -884,6 +889,19 @@ describe('Auth0Provider', () => {
       await expect(result.current.getAccessTokenSilently).rejects.toThrowError(
         'Get access token failed'
       );
+    });
+  });
+
+  it('should rethrow a NetworkError from getAccessTokenSilently unchanged', async () => {
+    const error = new NetworkError('Failed to fetch');
+    clientMock.getTokenSilently.mockRejectedValue(error);
+    const wrapper = createWrapper();
+    const { result } = renderHook(
+      () => useContext(Auth0Context),
+      { wrapper }
+    );
+    await act(async () => {
+      await expect(result.current.getAccessTokenSilently).rejects.toBe(error);
     });
   });
 

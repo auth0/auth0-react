@@ -63,6 +63,7 @@ export {
   InvalidConfigurationError,
   GenericError,
   UseDpopNonceError,
+  NetworkError,
   RedirectConnectAccountOptions,
   ConnectAccountRedirectResult,
   ResponseType,
