@@ -1,5 +1,11 @@
 # Change Log
 
+## [v2.31.0](https://github.com/auth0/auth0-react/tree/v2.31.0) (2026-12-01)
+[Full Changelog](https://github.com/auth0/auth0-react/compare/v2.30.0...v2.31.0)
+
+**Added**
+- feat: export NetworkError from auth0-spa-js [\#1339](https://github.com/auth0/auth0-react/pull/1339) ([yogeshchoudhary147](https://github.com/yogeshchoudhary147))
+
 ## [v2.30.0](https://github.com/auth0/auth0-react/tree/v2.30.0) (2026-10-30)
 [Full Changelog](https://github.com/auth0/auth0-react/compare/v2.29.0...v2.30.0)
 
