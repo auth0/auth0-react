@@ -6,6 +6,8 @@
 **Added**
 - feat: export NetworkError from auth0-spa-js [\#1339](https://github.com/auth0/auth0-react/pull/1339) ([yogeshchoudhary147](https://github.com/yogeshchoudhary147))
 
+**Note:** this release includes auth0-spa-js 2.31.0, so token request timeouts now throw `TimeoutError` with the message `Timeout`. `NetworkError` and `TimeoutError` both extend `GenericError`, so catch-all `instanceof GenericError` checks now match them.
+
 ## [v2.30.0](https://github.com/auth0/auth0-react/tree/v2.30.0) (2026-10-30)
 [Full Changelog](https://github.com/auth0/auth0-react/compare/v2.29.0...v2.30.0)
 
