@@ -40,7 +40,9 @@ import { reducer } from './reducer';
 import { initialAuthState, type AuthState } from './auth-state';
 
 /**
- * The account that has been connected during the connect flow.
+ * The account that has been connected during the connect flow. It has the `id`, `connection`,
+ * `access_type`, `scopes`, `created_at` and `expires_at` of the connected account, and leaves out
+ * the `appState` and `response_type` of the redirect result.
  *
  * @category Reference
  */
@@ -108,6 +110,9 @@ type Auth0ProviderBaseOptions<TUser extends User = User> = {
  * Options for `Auth0Provider` when configuring Auth0 via `domain` and `clientId`.
  * Use this type when building wrapper components around `Auth0Provider`.
  *
+ * It accepts `domain`, `clientId` and the other `Auth0ClientOptions`, plus `children`, `onRedirectCallback`,
+ * `skipRedirectCallback` and `context`. `client` cannot be set.
+ *
  * @category Getting Started
  */
 export type Auth0ProviderWithConfigOptions<TUser extends User = User> =
@@ -115,6 +120,8 @@ export type Auth0ProviderWithConfigOptions<TUser extends User = User> =
 
 /**
  * Options for `Auth0Provider` when supplying a pre-configured `Auth0Client` instance.
+ *
+ * It accepts `client`, plus `children`, `onRedirectCallback`, `skipRedirectCallback` and `context`.
  *
  * @category Getting Started
  */

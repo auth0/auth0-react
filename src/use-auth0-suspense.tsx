@@ -8,7 +8,7 @@ import { User } from '@auth0/auth0-spa-js';
 import Auth0Context, { Auth0ContextInterface } from './auth0-context';
 
 /**
- * The value returned by `useAuth0Suspense`: the full `useAuth0` interface minus
+ * The value returned by `useAuth0Suspense`: the full {@link Auth0ContextInterface} minus
  * `isLoading` and the internal `_initPromise`. `error` is
  * retained for post-init failures such as `loginWithPopup`.
  *
