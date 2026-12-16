@@ -41,8 +41,9 @@ import { initialAuthState, type AuthState } from './auth-state';
 
 /**
  * The account that has been connected during the connect flow. It has the `id`, `connection`,
- * `access_type`, `scopes`, `created_at` and `expires_at` of the connected account, and leaves out
- * the `appState` and `response_type` of the redirect result.
+ * `access_type` and `created_at` of the connected account, and the `scopes` and `expires_at` when
+ * they are present (both may be absent). It leaves out the `appState` and `response_type` of the
+ * redirect result.
  *
  * @category Reference
  */
