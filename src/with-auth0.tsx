@@ -31,7 +31,7 @@ export interface WithAuth0Props {
  *
  * @typeParam P - The props of the wrapped component. They must include {@link WithAuth0Props}.
  * @param Component - The class component to wrap.
- * @param context - The context to read from. Only provide it if the nearest `Auth0Provider` was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
+ * @param context - The context to read from. Pass the context of the `Auth0Provider` that the component needs, which is only necessary when that provider was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
  * @returns A component that renders `Component` with the `auth0` prop, and without that prop in its own props type.
  *
  * @category Hooks & HOCs

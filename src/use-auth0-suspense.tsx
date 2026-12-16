@@ -41,7 +41,7 @@ export type Auth0SuspenseContextInterface<TUser extends User = User> = Omit<
  * renders if that check succeeded, or throws again if it did not.
  *
  * @typeParam TUser - The type of the `user` field. It defaults to `User`.
- * @param context - The context to read from. Only provide it if the nearest `Auth0Provider` was given a `context` option, for example when you use multiple `Auth0Provider`s, so that this component is tied to that provider instead of the one for the default `Auth0Context`. Without it the default `Auth0Context` is read.
+ * @param context - The context to read from. Pass the context of the `Auth0Provider` that this component needs, which is only necessary when that provider was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
  * @returns The auth state and methods of the nearest `Auth0Provider`, available once initialization has completed.
  *
  * @category Hooks & HOCs
