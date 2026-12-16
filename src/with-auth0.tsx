@@ -7,6 +7,7 @@ import Auth0Context, { Auth0ContextInterface } from './auth0-context';
  * @category Hooks & HOCs
  */
 export interface WithAuth0Props {
+  /** The Auth0 context, the same object that `useAuth0` returns. */
   auth0: Auth0ContextInterface;
 }
 

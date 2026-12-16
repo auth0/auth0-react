@@ -196,8 +196,6 @@ export interface Auth0ContextInterface<TUser extends User = User>
   ) => Promise<TokenEndpointResponse>;
 
   /**
-   * @deprecated Use `loginWithCustomTokenExchange()` instead. This method will be removed in the next major version.
-   *
    * ```js
    * const tokenResponse = await exchangeToken({
    *   subject_token: 'external_token_value',
@@ -220,6 +218,8 @@ export interface Auth0ContextInterface<TUser extends User = User>
    * // Use:
    * const tokens = await loginWithCustomTokenExchange(options);
    * ```
+   *
+   * @deprecated Use `loginWithCustomTokenExchange()` instead. This method will be removed in the next major version.
    *
    * @param options - The options required to perform the token exchange
    * @returns A promise that resolves to the token endpoint response containing Auth0 tokens
