@@ -210,6 +210,10 @@ const createInitDeferred = (): InitDeferred => {
  * `Auth0Provider` directly from a Server Component such as `app/layout.tsx`.
  * Components that call hooks like `useAuth0` must still be Client Components.
  *
+ * @typeParam TUser - The type of the user object. It must extend `User` and defaults to `User`.
+ * @param opts - The provider options: either `domain` and `clientId` (plus any other `Auth0ClientOptions`) or a pre-configured `client`, and optionally `children`, `onRedirectCallback`, `skipRedirectCallback` and `context`.
+ * @returns The context provider element that renders `children`.
+ *
  * @category Getting Started
  */
 const Auth0Provider = <TUser extends User = User>(opts: Auth0ProviderOptions<TUser>) => {
