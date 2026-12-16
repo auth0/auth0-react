@@ -7,6 +7,10 @@
  * @category Errors
  */
 export class OAuthError extends Error {
+  /**
+   * @param error - The OAuth2 error code.
+   * @param error_description - A description of the error. When it is set it is also used as the error message, otherwise the error code is.
+   */
   constructor(public error: string, public error_description?: string) {
     super(error_description ?? error);
 
