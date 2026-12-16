@@ -21,7 +21,7 @@ import Auth0Context, { Auth0ContextInterface } from './auth0-context';
  *
  * @typeParam TUser - The type of the `user` field. It defaults to `User`.
  * @param context - The context to read from. Pass the context of the `Auth0Provider` that this component needs, which is only necessary when that provider was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
- * @returns The auth state and methods of the nearest `Auth0Provider`.
+ * @returns The auth state and methods of the `Auth0Provider` for that context.
  *
  * @category Hooks & HOCs
  */
