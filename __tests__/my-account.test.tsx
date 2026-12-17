@@ -3,6 +3,11 @@ import { Auth0Client, MyAccountApiError } from '@auth0/auth0-spa-js';
 import useAuth0 from '../src/use-auth0';
 import type {
   GetUserProfileOptions,
+  PasswordAuthenticationMethod,
+  PasswordEnrollmentChallengeOptions,
+  PasswordEnrollmentChallengeResponse,
+  PasswordEnrollmentVerifyOptions,
+  PasswordPolicy,
   ProfileFieldPolicy,
   UpdateUserProfileRequest,
   UserProfile,
@@ -326,6 +331,203 @@ describe('MyAccount API', () => {
         validation_errors: [
           { pointer: '/given_name', source: 'managed_by_identity_provider' },
         ],
+      });
+    });
+  });
+
+  describe('Password', () => {
+    const location =
+      'https://example.auth0.com/me/v1/authentication-methods/password%7Cnew';
+
+    const policy: PasswordPolicy = {
+      complexity: {
+        min_length: 8,
+        character_types: ['lowercase', 'uppercase', 'number', 'special'],
+        character_type_rule: 'all',
+        identical_characters: 'block',
+        sequential_characters: 'block',
+        max_length_exceeded: 'error',
+      },
+      profile_data: { active: true, blocked_fields: ['name', 'email'] },
+      history: { active: true, size: 5 },
+      dictionary: { active: true, default: 'en_10k' },
+    };
+
+    const passwordMethod: PasswordAuthenticationMethod = {
+      id: 'password|pwd_a1b2c3d4e5f6',
+      type: 'password',
+      identity_user_id: 'auth0|64e6abc',
+      last_password_reset: '2026-05-11T14:30:00.000Z',
+      created_at: '2025-01-15T10:00:00.000Z',
+      usage: ['primary'],
+    };
+
+    const badRequest = (detail: string) =>
+      new MyAccountApiError({
+        type: 'https://auth0.com/api-errors/A0E-400-0001',
+        status: 400,
+        title: 'Bad Request',
+        detail,
+      });
+
+    it('should start a password challenge and return the password policy', async () => {
+      const response: PasswordEnrollmentChallengeResponse = {
+        type: 'password',
+        id: 'password|new',
+        location,
+        auth_session: 'session-abc',
+        policy,
+      };
+      clientMock.myAccount.enrollmentChallenge.mockResolvedValueOnce(response);
+
+      const wrapper = createWrapper();
+      const { result } = renderHook(() => useAuth0(), { wrapper });
+
+      await waitFor(() => expect(result.current.isLoading).toBe(false));
+
+      const options: PasswordEnrollmentChallengeOptions = {
+        type: 'password',
+        connection: 'Username-Password-Authentication',
+        identity_user_id: 'auth0|64e6abc',
+      };
+      const challenge = await result.current.myAccount.enrollmentChallenge(
+        options
+      );
+      expect(clientMock.myAccount.enrollmentChallenge).toHaveBeenCalledWith({
+        type: 'password',
+        connection: 'Username-Password-Authentication',
+        identity_user_id: 'auth0|64e6abc',
+      });
+      expect(challenge).toEqual(response);
+
+      // Apps narrow the response on `type` to reach the policy
+      if (challenge.type !== 'password') {
+        throw new Error('Expected a password challenge');
+      }
+      expect(challenge.policy).toEqual(policy);
+    });
+
+    it('should propagate a MyAccountApiError from enrollmentChallenge when self-service password changes are disabled', async () => {
+      clientMock.myAccount.enrollmentChallenge.mockRejectedValueOnce(
+        badRequest('Self service password updating is disabled')
+      );
+
+      const wrapper = createWrapper();
+      const { result } = renderHook(() => useAuth0(), { wrapper });
+
+      await waitFor(() => expect(result.current.isLoading).toBe(false));
+
+      await expect(
+        result.current.myAccount.enrollmentChallenge({ type: 'password' })
+      ).rejects.toMatchObject({
+        name: 'MyAccountApiError',
+        status: 400,
+        detail: 'Self service password updating is disabled',
+      });
+    });
+
+    it('should set the password with myAccount.enrollmentVerify', async () => {
+      clientMock.myAccount.enrollmentVerify.mockResolvedValueOnce(
+        passwordMethod
+      );
+
+      const wrapper = createWrapper();
+      const { result } = renderHook(() => useAuth0(), { wrapper });
+
+      await waitFor(() => expect(result.current.isLoading).toBe(false));
+
+      const options: PasswordEnrollmentVerifyOptions = {
+        type: 'password',
+        location,
+        auth_session: 'session-abc',
+        new_password: 'example-new-password',
+      };
+      const method = await result.current.myAccount.enrollmentVerify(options);
+      expect(clientMock.myAccount.enrollmentVerify).toHaveBeenCalledWith({
+        type: 'password',
+        location,
+        auth_session: 'session-abc',
+        new_password: 'example-new-password',
+      });
+      expect(method).toEqual(passwordMethod);
+    });
+
+    it.each([
+      'Password is too weak',
+      'Password is too common',
+      'Password has previously been used',
+      'Password contains user information',
+      'Invalid or expired session',
+    ])(
+      'should propagate a MyAccountApiError with detail "%s" from enrollmentVerify',
+      async (detail) => {
+        clientMock.myAccount.enrollmentVerify.mockRejectedValueOnce(
+          badRequest(detail)
+        );
+
+        const wrapper = createWrapper();
+        const { result } = renderHook(() => useAuth0(), { wrapper });
+
+        await waitFor(() => expect(result.current.isLoading).toBe(false));
+
+        await expect(
+          result.current.myAccount.enrollmentVerify({
+            type: 'password',
+            location,
+            auth_session: 'session-abc',
+            new_password: 'example-new-password',
+          })
+        ).rejects.toMatchObject({
+          name: 'MyAccountApiError',
+          status: 400,
+          detail,
+        });
+      }
+    );
+
+    it('should look up the password by type and delete it by ID', async () => {
+      clientMock.myAccount.getAuthenticationMethods.mockResolvedValueOnce([
+        passwordMethod,
+      ]);
+
+      const wrapper = createWrapper();
+      const { result } = renderHook(() => useAuth0(), { wrapper });
+
+      await waitFor(() => expect(result.current.isLoading).toBe(false));
+
+      const methods = await result.current.myAccount.getAuthenticationMethods(
+        'password'
+      );
+      expect(
+        clientMock.myAccount.getAuthenticationMethods
+      ).toHaveBeenCalledWith('password');
+      expect(methods).toEqual([passwordMethod]);
+
+      await expect(
+        result.current.myAccount.deleteAuthenticationMethod(passwordMethod.id)
+      ).resolves.toBeUndefined();
+      // The ID is passed on as is; auth0-spa-js encodes it for the URL
+      expect(
+        clientMock.myAccount.deleteAuthenticationMethod
+      ).toHaveBeenCalledWith('password|pwd_a1b2c3d4e5f6');
+    });
+
+    it('should propagate a MyAccountApiError from deleteAuthenticationMethod when the password is the last primary method', async () => {
+      clientMock.myAccount.deleteAuthenticationMethod.mockRejectedValueOnce(
+        badRequest('Cannot delete last primary authentication method')
+      );
+
+      const wrapper = createWrapper();
+      const { result } = renderHook(() => useAuth0(), { wrapper });
+
+      await waitFor(() => expect(result.current.isLoading).toBe(false));
+
+      await expect(
+        result.current.myAccount.deleteAuthenticationMethod(passwordMethod.id)
+      ).rejects.toMatchObject({
+        name: 'MyAccountApiError',
+        status: 400,
+        detail: 'Cannot delete last primary authentication method',
       });
     });
   });
