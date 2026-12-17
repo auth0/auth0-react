@@ -56,8 +56,23 @@ export type ConnectedAccount = Omit<ConnectAccountRedirectResult, 'appState' | '
  * @category Getting Started
  */
 export type AppState = {
+  /**
+   * The path to send the user to after the redirect callback completes. Set it in the `appState`
+   * you pass to `loginWithRedirect` or `connectAccountWithRedirect`. The default `onRedirectCallback`
+   * replaces the current history entry with it, and falls back to the current pathname when it is
+   * not set.
+   */
   returnTo?: string;
+  /**
+   * The account the user connected. It is only set when the redirect was the end of the
+   * connect-account flow, that is when `response_type` is `connect_code`.
+   */
   connectedAccount?: ConnectedAccount;
+  /**
+   * The kind of redirect that was completed: `code` after logging in, `connect_code` after
+   * connecting an account. The provider sets it when it handles the redirect callback, you do
+   * not set it yourself.
+   */
   response_type?: ResponseType;
   [key: string]: any; // eslint-disable-line @typescript-eslint/no-explicit-any
 };
