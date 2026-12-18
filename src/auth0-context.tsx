@@ -525,6 +525,13 @@ export interface Auth0ContextInterface<TUser extends User = User>
    * They might change before General Availability, and Auth0 does not support beta
    * functionality for production use. The feature must be enabled for your tenant.
    *
+   * Password management is currently in
+   * [Early Access](https://auth0.com/docs/troubleshoot/product-lifecycle/product-release-stages#early-access)
+   * and must be enabled for your tenant. There are no separate password methods:
+   * `enrollmentChallenge({ type: 'password' })` returns the connection's password
+   * policy, `enrollmentVerify({ type: 'password', new_password, ... })` sets or
+   * changes the password, and `deleteAuthenticationMethod(id)` removes it.
+   *
    * @example
    * ```js
    * const { myAccount } = useAuth0();
@@ -540,6 +547,10 @@ export interface Auth0ContextInterface<TUser extends User = User>
    * const challenge = await myAccount.enrollmentChallenge({ type: 'passkey' });
    * const credential = await navigator.credentials.create({ publicKey: challenge.authn_params_public_key });
    * await myAccount.enrollmentVerify({ type: 'passkey', auth_session: challenge.auth_session, location: challenge.location, authn_response: credential });
+   *
+   * // Set or change the user's password
+   * const pwd = await myAccount.enrollmentChallenge({ type: 'password' });
+   * await myAccount.enrollmentVerify({ type: 'password', auth_session: pwd.auth_session, location: pwd.location, new_password: newPassword });
    *
    * // Remove an authentication method
    * await myAccount.deleteAuthenticationMethod('method-id');
