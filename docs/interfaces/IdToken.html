@@ -10,6 +10,11 @@
 <ul class="tsd-breadcrumb" aria-label="Breadcrumb">
 <li><a href="" aria-current="page">IdToken</a></li></ul>
 <h1>Interface IdToken</h1></div>
+<section class="tsd-panel tsd-comment">
+<div class="tsd-comment tsd-typography"><p>The claims of the ID token, decoded and validated by the SDK.</p>
+<p><code>__raw</code> holds the encoded token. The standard OpenID Connect claims are typed,
+and any custom claim is available through the index signature.</p>
+</div></section>
 <div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">IdToken</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#__raw">__raw</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#acr">acr</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#act">act</a><span class="tsd-signature-symbol">?:</span> <a href="ActClaim.html" class="tsd-signature-type tsd-kind-interface">ActClaim</a><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#address">address</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#amr">amr</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#at_hash">at_hash</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#aud">aud</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#auth_time">auth_time</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#azp">azp</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#birthdate">birthdate</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#c_hash">c_hash</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#cnf">cnf</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#email">email</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#email_verified">email_verified</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#exp">exp</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#family_name">family_name</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#gender">gender</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#given_name">given_name</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#iat">iat</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#iss">iss</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#jti">jti</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#locale">locale</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#middle_name">middle_name</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#name">name</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#nbf">nbf</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#nickname">nickname</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#nonce">nonce</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#org_id">org_id</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#org_name">org_name</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#phone_number">phone_number</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#phone_number_verified">phone_number_verified</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#picture">picture</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#preferred_username">preferred_username</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#profile">profile</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#session_expiry">session_expiry</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#sid">sid</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#sub_jwk">sub_jwk</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#updated_at">updated_at</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#website">website</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#zoneinfo">zoneinfo</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div>
 <section class="tsd-panel">
 <h4 class="tsd-before-signature">Indexable</h4>
@@ -17,7 +22,7 @@
 <li class="tsd-index-signature">
 <div class="tsd-signature"><span class="tsd-signature-symbol">[</span><span class="tsd-kind-parameter">key</span>: <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">any</span></div></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:897</li></ul></aside>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:970</li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -71,14 +76,18 @@
 <section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="__raw"><span>__<wbr/>raw</span><a href="#__raw" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">__raw</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">__raw</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The encoded ID token, as a JWT string.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:898</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:972</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="acr"><code class="tsd-tag">Optional</code><span>acr</span><a href="#acr" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">acr</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">acr</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The authentication context class reference: the level of assurance of the authentication.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:929</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1034</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="act"><code class="tsd-tag">Optional</code><span>act</span><a href="#act" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">act</span><span class="tsd-signature-symbol">?:</span> <a href="ActClaim.html" class="tsd-signature-type tsd-kind-interface">ActClaim</a></div>
@@ -87,162 +96,224 @@ Identifies the acting party that has been delegated authority to act on behalf
 of the subject. Set via Auth0 Actions using the <code>setActor</code> command.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:946</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1057</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="address"><code class="tsd-tag">Optional</code><span>address</span><a href="#address" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">address</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">address</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The preferred postal address of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:916</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1008</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="amr"><code class="tsd-tag">Optional</code><span>amr</span><a href="#amr" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">amr</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">amr</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
+<div class="tsd-comment tsd-typography"><p>The authentication methods references: the methods used to authenticate the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:930</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1036</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="at_hash"><code class="tsd-tag">Optional</code><span>at_<wbr/>hash</span><a href="#at_hash" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">at_hash</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">at_hash</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The hash of the access token that was issued with this ID token.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:927</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1030</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="aud"><code class="tsd-tag">Optional</code><span>aud</span><a href="#aud" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">aud</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">aud</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The audience of the token: the client ID of your application.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:919</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1014</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="auth_time"><code class="tsd-tag">Optional</code><span>auth_<wbr/>time</span><a href="#auth_time" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">auth_time</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">auth_time</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The time the user last authenticated.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:926</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1028</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="azp"><code class="tsd-tag">Optional</code><span>azp</span><a href="#azp" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">azp</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">azp</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The authorized party: the client ID the token was issued to.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:924</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1024</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="birthdate"><code class="tsd-tag">Optional</code><span>birthdate</span><a href="#birthdate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">birthdate</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">birthdate</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The birthday of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:911</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:998</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="c_hash"><code class="tsd-tag">Optional</code><span>c_<wbr/>hash</span><a href="#c_hash" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">c_hash</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">c_hash</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The hash of the authorization code that was issued with this ID token.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:928</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1032</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="cnf"><code class="tsd-tag">Optional</code><span>cnf</span><a href="#cnf" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">cnf</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">cnf</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The confirmation claim: binds the token to a key, such as a DPoP key.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:932</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1040</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="email"><code class="tsd-tag">Optional</code><span>email</span><a href="#email" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">email</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">email</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The preferred email address of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:908</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:992</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="email_verified"><code class="tsd-tag">Optional</code><span>email_<wbr/>verified</span><a href="#email_verified" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">email_verified</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">email_verified</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span></div>
+<div class="tsd-comment tsd-typography"><p>Whether the email address of the user has been verified.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:909</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:994</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="exp"><code class="tsd-tag">Optional</code><span>exp</span><a href="#exp" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">exp</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">exp</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div>
+<div class="tsd-comment tsd-typography"><p>The time the token expires, in seconds since the Unix epoch.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:920</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1016</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="family_name"><code class="tsd-tag">Optional</code><span>family_<wbr/>name</span><a href="#family_name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">family_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">family_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The family name, last name or surname of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:901</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:978</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="gender"><code class="tsd-tag">Optional</code><span>gender</span><a href="#gender" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">gender</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">gender</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The gender of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:910</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:996</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="given_name"><code class="tsd-tag">Optional</code><span>given_<wbr/>name</span><a href="#given_name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">given_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">given_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The given name, first name or forename of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:900</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:976</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="iat"><code class="tsd-tag">Optional</code><span>iat</span><a href="#iat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">iat</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">iat</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div>
+<div class="tsd-comment tsd-typography"><p>The time the token was issued, in seconds since the Unix epoch.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:922</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1020</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="iss"><code class="tsd-tag">Optional</code><span>iss</span><a href="#iss" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">iss</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">iss</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The issuer of the token: the URL of your Auth0 tenant.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:918</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1012</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="jti"><code class="tsd-tag">Optional</code><span>jti</span><a href="#jti" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">jti</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">jti</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The unique identifier of the token.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:923</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1022</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="locale"><code class="tsd-tag">Optional</code><span>locale</span><a href="#locale" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">locale</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">locale</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The locale of the user, for example <code>en-US</code>.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:913</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1002</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="middle_name"><code class="tsd-tag">Optional</code><span>middle_<wbr/>name</span><a href="#middle_name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">middle_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">middle_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The middle name of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:902</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:980</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="name"><code class="tsd-tag">Optional</code><span>name</span><a href="#name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The full name of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:899</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:974</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="nbf"><code class="tsd-tag">Optional</code><span>nbf</span><a href="#nbf" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">nbf</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">nbf</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div>
+<div class="tsd-comment tsd-typography"><p>The time before which the token must not be accepted, in seconds since the Unix epoch.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:921</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1018</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="nickname"><code class="tsd-tag">Optional</code><span>nickname</span><a href="#nickname" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">nickname</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">nickname</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The casual name of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:903</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:982</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="nonce"><code class="tsd-tag">Optional</code><span>nonce</span><a href="#nonce" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">nonce</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">nonce</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The value sent in the authorization request, used to prevent replay attacks.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:925</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1026</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="org_id"><code class="tsd-tag">Optional</code><span>org_<wbr/>id</span><a href="#org_id" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">org_id</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">org_id</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The ID of the organization the user logged in with.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:934</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1044</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="org_name"><code class="tsd-tag">Optional</code><span>org_<wbr/>name</span><a href="#org_name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">org_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">org_name</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The name of the organization the user logged in with.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:935</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1046</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="phone_number"><code class="tsd-tag">Optional</code><span>phone_<wbr/>number</span><a href="#phone_number" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">phone_number</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">phone_number</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The preferred phone number of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:914</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1004</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="phone_number_verified"><code class="tsd-tag">Optional</code><span>phone_<wbr/>number_<wbr/>verified</span><a href="#phone_number_verified" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">phone_number_verified</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">phone_number_verified</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span></div>
+<div class="tsd-comment tsd-typography"><p>Whether the phone number of the user has been verified.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:915</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1006</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="picture"><code class="tsd-tag">Optional</code><span>picture</span><a href="#picture" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">picture</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">picture</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The URL of the profile picture of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:906</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:988</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="preferred_username"><code class="tsd-tag">Optional</code><span>preferred_<wbr/>username</span><a href="#preferred_username" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">preferred_username</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">preferred_username</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The shorthand name the user wants to be referred to by, such as a username.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:904</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:984</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="profile"><code class="tsd-tag">Optional</code><span>profile</span><a href="#profile" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">profile</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">profile</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The URL of the profile page of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:905</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:986</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="session_expiry"><code class="tsd-tag">Optional</code><span>session_<wbr/>expiry</span><a href="#session_expiry" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">session_expiry</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span></div>
@@ -250,32 +321,42 @@ of the subject. Set via Auth0 Actions using the <code>setActor</code> command.</
 When present, the SDK will not return tokens after this point in time.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:940</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1051</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="sid"><code class="tsd-tag">Optional</code><span>sid</span><a href="#sid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">sid</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">sid</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The identifier of the session of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:933</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1042</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="sub_jwk"><code class="tsd-tag">Optional</code><span>sub_<wbr/>jwk</span><a href="#sub_jwk" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">sub_jwk</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">sub_jwk</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The public key used to check the signature of the ID token.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:931</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1038</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updated_at"><code class="tsd-tag">Optional</code><span>updated_<wbr/>at</span><a href="#updated_at" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">updated_at</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">updated_at</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The time the profile of the user was last updated.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:917</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1010</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="website"><code class="tsd-tag">Optional</code><span>website</span><a href="#website" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">website</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">website</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The URL of the website or blog of the user.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:907</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:990</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="zoneinfo"><code class="tsd-tag">Optional</code><span>zoneinfo</span><a href="#zoneinfo" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">zoneinfo</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">zoneinfo</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>The time zone of the user, for example <code>Europe/Paris</code>.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:912</li></ul></aside></section></section></details></div>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/global.d.ts:1000</li></ul></aside></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

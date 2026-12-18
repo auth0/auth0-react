@@ -10,14 +10,20 @@
 <ul class="tsd-breadcrumb" aria-label="Breadcrumb">
 <li><a href="" aria-current="page">PasskeyError</a></li></ul>
 <h1>Class PasskeyError</h1></div>
-<section class="tsd-panel tsd-hierarchy" data-refl="737">
+<section class="tsd-panel tsd-comment">
+<div class="tsd-comment tsd-typography"><p>Thrown when a passkey operation fails in the browser, for example when WebAuthn is
+not supported or the browser returns no credential. Errors that the browser itself
+raises, such as the <code>NotAllowedError</code> when the user dismisses the prompt, are not wrapped
+and reach the caller unchanged.</p>
+</div></section>
+<section class="tsd-panel tsd-hierarchy" data-refl="735">
 <h4>Hierarchy</h4>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><span class="tsd-signature-type">Error</span>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><span class="tsd-hierarchy-target">PasskeyError</span></li></ul></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:7</li></ul></aside>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:19</li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -44,26 +50,36 @@
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">code</span>: <span class="tsd-signature-type">string</span></span></li>
-<li><span><span class="tsd-kind-parameter">message</span>: <span class="tsd-signature-type">string</span></span></li>
-<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">cause</span>: <span class="tsd-signature-type">PasskeyErrorResponse</span></span></li></ul></div>
+<li><span><span class="tsd-kind-parameter">code</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>A code for the failure, such as <code>passkey_not_supported</code> or <code>passkey_cancelled</code>.</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">message</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>A description of the failure.</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">cause</span>: <span class="tsd-signature-type">PasskeyErrorResponse</span></span>
+<div class="tsd-comment tsd-typography"><p>The underlying error response, if there is one.</p>
+</div></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">PasskeyError</a></h4><aside class="tsd-sources">
 <p>Overrides Error.constructor</p>
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:10</li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:29</li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="properties-1">Properties<a href="#properties-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="cause"><code class="tsd-tag">Optional</code> <code class="tsd-tag">Readonly</code><span>cause</span><a href="#cause" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">cause</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">PasskeyErrorResponse</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">cause</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">PasskeyErrorResponse</span></div>
+<div class="tsd-comment tsd-typography"><p>The underlying error response, if there is one.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:9</li></ul></aside></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:23</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="code"><code class="tsd-tag">Readonly</code><span>code</span><a href="#code" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">code</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<div class="tsd-signature"><span class="tsd-kind-property">code</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
+<div class="tsd-comment tsd-typography"><p>A code for the failure, such as <code>passkey_not_supported</code> or <code>passkey_cancelled</code>.</p>
+</div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:8</li></ul></aside></section></section></details></div>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/passkey/errors.d.ts:21</li></ul></aside></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

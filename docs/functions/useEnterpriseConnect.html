@@ -26,10 +26,13 @@ that sets <code>login_hint</code> to the provided email.</p>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">context</span>: <span class="tsd-signature-type">Context</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/Auth0ContextInterface.html" class="tsd-signature-type tsd-kind-interface">Auth0ContextInterface</a><span class="tsd-signature-symbol">&lt;</span><a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> = Auth0Context</span></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <a href="../interfaces/UseEnterpriseConnect.html" class="tsd-signature-type tsd-kind-interface">UseEnterpriseConnect</a></h4><aside class="tsd-sources">
+<li><span><span class="tsd-kind-parameter">context</span>: <span class="tsd-signature-type">Context</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/Auth0ContextInterface.html" class="tsd-signature-type tsd-kind-interface">Auth0ContextInterface</a><span class="tsd-signature-symbol">&lt;</span><a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> = Auth0Context</span></span>
+<div class="tsd-comment tsd-typography"><p>The context to read from. Pass the context of the <code>Auth0Provider</code> that this component needs, which is only necessary when that provider was given a <code>context</code> option, for example when you use multiple <code>Auth0Provider</code>s. Without it the default <code>Auth0Context</code> is read.</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="../interfaces/UseEnterpriseConnect.html" class="tsd-signature-type tsd-kind-interface">UseEnterpriseConnect</a></h4><p>The <code>isFederatedDomain</code> and <code>loginWithSSO</code> functions.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/fe31e5a90530c73dea29ccb3888286752138fc31/src/use-enterprise-connect.tsx#L50">src/use-enterprise-connect.tsx:50</a></li></ul></aside></div></li></ul></section></div>
+<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-enterprise-connect.tsx#L53">src/use-enterprise-connect.tsx:53</a></li></ul></aside></div></li></ul></section></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

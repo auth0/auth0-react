@@ -27,14 +27,19 @@ Components that call hooks like <code>useAuth0</code> must still be Client Compo
 <section class="tsd-panel">
 <h4>Type Parameters</h4>
 <ul class="tsd-type-parameter-list">
-<li><span id="auth0providertuser"><span class="tsd-kind-type-parameter">TUser</span> <span class="tsd-signature-keyword">extends</span> <a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a> = <a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a></span></li></ul></section>
+<li><span id="auth0providertuser"><span class="tsd-kind-type-parameter">TUser</span> <span class="tsd-signature-keyword">extends</span> <a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a> = <a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a></span>
+<div class="tsd-comment tsd-typography"><p>The type of the user object. It must extend <code>User</code> and defaults to <code>User</code>.</p>
+</div></li></ul></section>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">opts</span>: <a href="../types/Auth0ProviderOptions.html" class="tsd-signature-type tsd-kind-type-alias">Auth0ProviderOptions</a><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#auth0providertuser">TUser</a><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Element</span></h4><aside class="tsd-sources">
+<li><span><span class="tsd-kind-parameter">opts</span>: <a href="../types/Auth0ProviderOptions.html" class="tsd-signature-type tsd-kind-type-alias">Auth0ProviderOptions</a><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#auth0providertuser">TUser</a><span class="tsd-signature-symbol">&gt;</span></span>
+<div class="tsd-comment tsd-typography"><p>The provider options: either <code>domain</code> and <code>clientId</code> (plus any other <code>Auth0ClientOptions</code>) or a pre-configured <code>client</code>, and optionally <code>children</code>, <code>onRedirectCallback</code>, <code>skipRedirectCallback</code> and <code>context</code>.</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Element</span></h4><p>The context provider element that renders <code>children</code>.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/fe31e5a90530c73dea29ccb3888286752138fc31/src/auth0-provider.tsx#L215">src/auth0-provider.tsx:215</a></li></ul></aside></div></li></ul></section></div>
+<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L242">src/auth0-provider.tsx:242</a></li></ul></aside></div></li></ul></section></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

@@ -21,7 +21,7 @@ Each slot stores only its own access token and expiry.</p>
 </div></section>
 <div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">AnonymousSessionApiClient</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-call-signature" href="#createsession-1">createSession</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="CreateAnonymousSessionOptions.html" class="tsd-signature-type tsd-kind-interface">CreateAnonymousSessionOptions</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="AnonymousSession.html" class="tsd-signature-type tsd-kind-interface">AnonymousSession</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#getclaims-1">getClaims</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#gettokensilently-1">getTokenSilently</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../types/AnonymousGetTokenSilentlyOptions.html" class="tsd-signature-type tsd-kind-type-alias">AnonymousGetTokenSilentlyOptions</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">AnonymousTokenResult</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#hassession-1">hasSession</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#logout-1">logout</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#minttransfertoken-1">mintTransferToken</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:26</li></ul></aside>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:29</li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -50,10 +50,13 @@ Each slot stores only its own access token and expiry.</p>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="CreateAnonymousSessionOptions.html" class="tsd-signature-type tsd-kind-interface">CreateAnonymousSessionOptions</a></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="AnonymousSession.html" class="tsd-signature-type tsd-kind-interface">AnonymousSession</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="CreateAnonymousSessionOptions.html" class="tsd-signature-type tsd-kind-interface">CreateAnonymousSessionOptions</a></span>
+<div class="tsd-comment tsd-typography"><p>Optional settings for the session, such as the <code>audience</code> and <code>scope</code> to request.</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="AnonymousSession.html" class="tsd-signature-type tsd-kind-interface">AnonymousSession</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The new anonymous session, including its session token and access token.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:35</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:47</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getclaims"><span>get<wbr/>Claims</span><a href="#getclaims" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -63,9 +66,10 @@ Each slot stores only its own access token and expiry.</p>
 <div class="tsd-comment tsd-typography"><p>Always returns <code>null</code> in EA — session tokens are issued as opaque JWEs and
 cannot be decoded client-side. Reserved for future JWT format support.</p>
 </div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">null</span></h4><aside class="tsd-sources">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">null</span></h4><p>Always <code>null</code>.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:66</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:88</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="gettokensilently"><span>get<wbr/>Token<wbr/>Silently</span><a href="#gettokensilently" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -82,14 +86,17 @@ thrown — call <code>createSession()</code> to start a new session.</p>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../types/AnonymousGetTokenSilentlyOptions.html" class="tsd-signature-type tsd-kind-type-alias">AnonymousGetTokenSilentlyOptions</a></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">AnonymousTokenResult</span><span class="tsd-signature-symbol">&gt;</span></h4>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../types/AnonymousGetTokenSilentlyOptions.html" class="tsd-signature-type tsd-kind-type-alias">AnonymousGetTokenSilentlyOptions</a></span>
+<div class="tsd-comment tsd-typography"><p>Optional <code>audience</code> and <code>scope</code> to get the access token for.</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">AnonymousTokenResult</span><span class="tsd-signature-symbol">&gt;</span></h4><p>The anonymous access token, with its expiry and scope.</p>
+
 <div class="tsd-comment tsd-typography">
 <div class="tsd-tag-throws">
 <h4 class="tsd-anchor-link" id="throws">Throws<a href="#throws" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>with code <code>session_expired</code> if the session token has expired.</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:47</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:61</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="hassession"><span>has<wbr/>Session</span><a href="#hassession" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -98,9 +105,10 @@ thrown — call <code>createSession()</code> to start a new session.</p>
 <div class="tsd-description">
 <div class="tsd-comment tsd-typography"><p>Returns true if a session token exists in the local cache.</p>
 </div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p><code>true</code> if a session token is stored locally, otherwise <code>false</code>.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:61</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:81</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="logout"><span>logout</span><a href="#logout" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -109,9 +117,10 @@ thrown — call <code>createSession()</code> to start a new session.</p>
 <div class="tsd-description">
 <div class="tsd-comment tsd-typography"><p>Ends the anonymous session and clears all locally stored tokens.</p>
 </div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4><p>A promise that resolves once the session has ended and the local tokens are cleared.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:57</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:75</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="minttransfertoken"><span>mint<wbr/>Transfer<wbr/>Token</span><a href="#minttransfertoken" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -122,9 +131,10 @@ thrown — call <code>createSession()</code> to start a new session.</p>
 anonymous session during <code>loginWithRedirect()</code>. Returns <code>null</code> if no session
 is active or the request fails — callers must never be blocked from login.</p>
 </div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">&gt;</span></h4><p>The transfer token, or <code>null</code> if there is no active session or the request fails.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:53</li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in node_modules/@auth0/auth0-spa-js/dist/typings/anonymous/AnonymousSessionApiClient.d.ts:69</li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

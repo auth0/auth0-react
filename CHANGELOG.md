@@ -1,5 +1,14 @@
 # Change Log
 
+## [v2.32.0](https://github.com/auth0/auth0-react/tree/v2.32.0) (2026-12-18)
+[Full Changelog](https://github.com/auth0/auth0-react/compare/v2.31.0...v2.32.0)
+
+**Added**
+- feat(myaccount): add password management support [\#1351](https://github.com/auth0/auth0-react/pull/1351) ([siddhikotak](https://github.com/siddhikotak))
+
+**Changed**
+- docs: improve JSDoc for hooks, HOCs, Auth0Provider and error types [\#1332](https://github.com/auth0/auth0-react/pull/1332) ([cschetan77](https://github.com/cschetan77))
+
 ## [v2.31.0](https://github.com/auth0/auth0-react/tree/v2.31.0) (2026-12-01)
 [Full Changelog](https://github.com/auth0/auth0-react/compare/v2.30.0...v2.31.0)
 
