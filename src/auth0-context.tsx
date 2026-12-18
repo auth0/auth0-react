@@ -94,6 +94,8 @@ export interface Auth0ContextInterface<TUser extends User = User>
    * parameters will be auto-generated. If the response is successful,
    * results will be valid according to their expiration times.
    *
+   * @returns The access token, or `undefined` if none is available.
+   *
    * @category Tokens
    */
   getAccessTokenWithPopup: (
@@ -107,6 +109,8 @@ export interface Auth0ContextInterface<TUser extends User = User>
    * ```
    *
    * Returns all claims from the id_token if available.
+   *
+   * @returns The id_token claims, or `undefined` if no id_token is available.
    *
    * @category User Profile
    */
@@ -342,6 +346,9 @@ export interface Auth0ContextInterface<TUser extends User = User>
    * will be valid according to their expiration times.
    *
    * @param url The URL to that should be used to retrieve the `state` and `code` values. Defaults to `window.location.href` if not given.
+   * @returns The result of the redirect. A `RedirectLoginResult` after a login, or a
+   *   `ConnectAccountRedirectResult` after connecting an account; check `response_type`
+   *   (`code` or `connect_code`) to tell them apart.
    *
    * @category Authentication
    */
