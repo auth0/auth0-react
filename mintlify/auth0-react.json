@@ -39,7 +39,7 @@
 					"fileName": "src/auth0-provider.tsx",
 					"line": 242,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L242"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L242"
 				}
 			],
 			"signatures": [
@@ -126,7 +126,7 @@
 							"fileName": "src/auth0-provider.tsx",
 							"line": 242,
 							"character": 22,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L242"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L242"
 						}
 					],
 					"typeParameters": [
@@ -295,7 +295,7 @@
 					"fileName": "src/use-auth0.tsx",
 					"line": 28,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-auth0.tsx#L28"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-auth0.tsx#L28"
 				}
 			],
 			"signatures": [
@@ -444,7 +444,7 @@
 							"fileName": "src/use-auth0.tsx",
 							"line": 28,
 							"character": 17,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-auth0.tsx#L28"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-auth0.tsx#L28"
 						}
 					],
 					"typeParameters": [
@@ -598,7 +598,7 @@
 					"fileName": "src/use-auth0-suspense.tsx",
 					"line": 49,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-auth0-suspense.tsx#L49"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-auth0-suspense.tsx#L49"
 				}
 			],
 			"signatures": [
@@ -669,7 +669,7 @@
 							"fileName": "src/use-auth0-suspense.tsx",
 							"line": 49,
 							"character": 25,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-auth0-suspense.tsx#L49"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-auth0-suspense.tsx#L49"
 						}
 					],
 					"typeParameters": [
@@ -823,7 +823,7 @@
 					"fileName": "src/use-enterprise-connect.tsx",
 					"line": 53,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-enterprise-connect.tsx#L53"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-enterprise-connect.tsx#L53"
 				}
 			],
 			"signatures": [
@@ -926,7 +926,7 @@
 							"fileName": "src/use-enterprise-connect.tsx",
 							"line": 53,
 							"character": 29,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-enterprise-connect.tsx#L53"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-enterprise-connect.tsx#L53"
 						}
 					],
 					"parameters": [
@@ -1026,7 +1026,7 @@
 					"fileName": "src/with-auth0.tsx",
 					"line": 39,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-auth0.tsx#L39"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-auth0.tsx#L39"
 				}
 			],
 			"signatures": [
@@ -1089,7 +1089,7 @@
 							"fileName": "src/with-auth0.tsx",
 							"line": 39,
 							"character": 18,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-auth0.tsx#L39"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-auth0.tsx#L39"
 						}
 					],
 					"typeParameters": [
@@ -1287,7 +1287,7 @@
 					"fileName": "src/with-authentication-required.tsx",
 					"line": 112,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L112"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L112"
 				}
 			],
 			"signatures": [
@@ -1350,7 +1350,7 @@
 							"fileName": "src/with-authentication-required.tsx",
 							"line": 112,
 							"character": 35,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L112"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L112"
 						}
 					],
 					"typeParameters": [
@@ -9427,7 +9427,7 @@
 							"fileName": "src/errors.tsx",
 							"line": 14,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/errors.tsx#L14"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/errors.tsx#L14"
 						}
 					],
 					"signatures": [
@@ -9442,7 +9442,7 @@
 									"fileName": "src/errors.tsx",
 									"line": 14,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/errors.tsx#L14"
+									"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/errors.tsx#L14"
 								}
 							],
 							"parameters": [
@@ -9529,7 +9529,7 @@
 							"fileName": "src/errors.tsx",
 							"line": 14,
 							"character": 21,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/errors.tsx#L14"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/errors.tsx#L14"
 						}
 					],
 					"type": {
@@ -9559,7 +9559,7 @@
 							"fileName": "src/errors.tsx",
 							"line": 14,
 							"character": 43,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/errors.tsx#L14"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/errors.tsx#L14"
 						}
 					],
 					"type": {
@@ -9588,7 +9588,7 @@
 					"fileName": "src/errors.tsx",
 					"line": 9,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/errors.tsx#L9"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/errors.tsx#L9"
 				}
 			],
 			"extendedTypes": [
@@ -15936,9 +15936,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 578,
+							"line": 585,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L578"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L585"
 						}
 					],
 					"type": {
@@ -15996,9 +15996,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 289,
+							"line": 293,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L289"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L293"
 						}
 					],
 					"type": {
@@ -16112,9 +16112,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 401,
+							"line": 408,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L401"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L408"
 						}
 					],
 					"type": {
@@ -16487,9 +16487,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 194,
+							"line": 198,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L194"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L198"
 						}
 					],
 					"type": {
@@ -16599,7 +16599,7 @@
 							"fileName": "src/auth-state.tsx",
 							"line": 35,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth-state.tsx#L35"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth-state.tsx#L35"
 						}
 					],
 					"type": {
@@ -16688,9 +16688,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 229,
+							"line": 233,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L229"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L233"
 						}
 					],
 					"type": {
@@ -16805,9 +16805,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 389,
+							"line": 396,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L389"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L396"
 						}
 					],
 					"type": {
@@ -17157,7 +17157,7 @@
 							"fileName": "src/auth0-context.tsx",
 							"line": 83,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L83"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L83"
 						}
 					],
 					"type": {
@@ -17542,9 +17542,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 99,
+							"line": 101,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L99"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L101"
 						}
 					],
 					"type": {
@@ -17562,6 +17562,28 @@
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
+									"comment": {
+										"summary": [],
+										"blockTags": [
+											{
+												"tag": "@returns",
+												"content": [
+													{
+														"kind": "text",
+														"text": "The access token, or "
+													},
+													{
+														"kind": "code",
+														"text": "`undefined`"
+													},
+													{
+														"kind": "text",
+														"text": " if none is available."
+													}
+												]
+											}
+										]
+									},
 									"parameters": [
 										{
 											"id": 85,
@@ -17656,9 +17678,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 414,
+							"line": 421,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L414"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L421"
 						}
 					],
 					"type": {
@@ -17801,9 +17823,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 365,
+							"line": 372,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L365"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L372"
 						}
 					],
 					"type": {
@@ -17981,9 +18003,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 113,
+							"line": 117,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L113"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L117"
 						}
 					],
 					"type": {
@@ -18001,6 +18023,28 @@
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
+									"comment": {
+										"summary": [],
+										"blockTags": [
+											{
+												"tag": "@returns",
+												"content": [
+													{
+														"kind": "text",
+														"text": "The id_token claims, or "
+													},
+													{
+														"kind": "code",
+														"text": "`undefined`"
+													},
+													{
+														"kind": "text",
+														"text": " if no id_token is available."
+													}
+												]
+											}
+										]
+									},
 									"type": {
 										"type": "reference",
 										"target": {
@@ -18069,9 +18113,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 348,
+							"line": 355,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L348"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L355"
 						}
 					],
 					"type": {
@@ -18089,6 +18133,60 @@
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
+									"comment": {
+										"summary": [],
+										"blockTags": [
+											{
+												"tag": "@returns",
+												"content": [
+													{
+														"kind": "text",
+														"text": "The result of the redirect. A "
+													},
+													{
+														"kind": "code",
+														"text": "`RedirectLoginResult`"
+													},
+													{
+														"kind": "text",
+														"text": " after a login, or a\n  "
+													},
+													{
+														"kind": "code",
+														"text": "`ConnectAccountRedirectResult`"
+													},
+													{
+														"kind": "text",
+														"text": " after connecting an account; check "
+													},
+													{
+														"kind": "code",
+														"text": "`response_type`"
+													},
+													{
+														"kind": "text",
+														"text": "\n  ("
+													},
+													{
+														"kind": "code",
+														"text": "`code`"
+													},
+													{
+														"kind": "text",
+														"text": " or "
+													},
+													{
+														"kind": "code",
+														"text": "`connect_code`"
+													},
+													{
+														"kind": "text",
+														"text": ") to tell them apart."
+													}
+												]
+											}
+										]
+									},
 									"parameters": [
 										{
 											"id": 126,
@@ -18216,7 +18314,7 @@
 							"fileName": "src/auth-state.tsx",
 							"line": 21,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth-state.tsx#L21"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth-state.tsx#L21"
 						}
 					],
 					"type": {
@@ -18281,7 +18379,7 @@
 							"fileName": "src/auth-state.tsx",
 							"line": 14,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth-state.tsx#L14"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth-state.tsx#L14"
 						}
 					],
 					"type": {
@@ -18350,9 +18448,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 165,
+							"line": 169,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L165"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L169"
 						}
 					],
 					"type": {
@@ -18538,9 +18636,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 264,
+							"line": 268,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L264"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L268"
 						}
 					],
 					"type": {
@@ -18667,9 +18765,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 244,
+							"line": 248,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L244"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L248"
 						}
 					],
 					"type": {
@@ -18781,9 +18879,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 305,
+							"line": 309,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L305"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L309"
 						}
 					],
 					"type": {
@@ -18920,9 +19018,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 470,
+							"line": 477,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L470"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L477"
 						}
 					],
 					"type": {
@@ -19101,9 +19199,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 561,
+							"line": 568,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L561"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L568"
 						}
 					],
 					"type": {
@@ -19289,9 +19387,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 501,
+							"line": 508,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L501"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L508"
 						}
 					],
 					"type": {
@@ -19397,9 +19495,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 336,
+							"line": 340,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L336"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L340"
 						}
 					],
 					"type": {
@@ -19528,9 +19626,9 @@
 					"sources": [
 						{
 							"fileName": "src/auth0-context.tsx",
-							"line": 379,
+							"line": 386,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L379"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L386"
 						}
 					],
 					"type": {
@@ -19684,7 +19782,7 @@
 							"fileName": "src/auth-state.tsx",
 							"line": 28,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth-state.tsx#L28"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth-state.tsx#L28"
 						}
 					],
 					"type": {
@@ -19811,7 +19909,7 @@
 					"fileName": "src/auth0-context.tsx",
 					"line": 53,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L53"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L53"
 				}
 			],
 			"typeParameters": [
@@ -26414,7 +26512,7 @@
 					"fileName": "src/auth0-context.tsx",
 					"line": 36,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L36"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L36"
 				}
 			],
 			"extendedTypes": [
@@ -32706,7 +32804,7 @@
 					"fileName": "src/auth0-context.tsx",
 					"line": 43,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L43"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L43"
 				}
 			],
 			"typeParameters": [
@@ -33448,7 +33546,7 @@
 							"fileName": "src/use-enterprise-connect.tsx",
 							"line": 23,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-enterprise-connect.tsx#L23"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-enterprise-connect.tsx#L23"
 						}
 					],
 					"type": {
@@ -33550,7 +33648,7 @@
 							"fileName": "src/use-enterprise-connect.tsx",
 							"line": 32,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-enterprise-connect.tsx#L32"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-enterprise-connect.tsx#L32"
 						}
 					],
 					"type": {
@@ -33640,7 +33738,7 @@
 					"fileName": "src/use-enterprise-connect.tsx",
 					"line": 16,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-enterprise-connect.tsx#L16"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-enterprise-connect.tsx#L16"
 				}
 			]
 		},
@@ -34388,7 +34486,7 @@
 							"fileName": "src/with-auth0.tsx",
 							"line": 11,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-auth0.tsx#L11"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-auth0.tsx#L11"
 						}
 					],
 					"type": {
@@ -34412,7 +34510,7 @@
 					"fileName": "src/with-auth0.tsx",
 					"line": 9,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-auth0.tsx#L9"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-auth0.tsx#L9"
 				}
 			]
 		},
@@ -34463,7 +34561,7 @@
 							"fileName": "src/with-authentication-required.tsx",
 							"line": 94,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L94"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L94"
 						}
 					],
 					"type": {
@@ -34543,7 +34641,7 @@
 							"fileName": "src/with-authentication-required.tsx",
 							"line": 88,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L88"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L88"
 						}
 					],
 					"type": {
@@ -34586,7 +34684,7 @@
 							"fileName": "src/with-authentication-required.tsx",
 							"line": 73,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L73"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L73"
 						}
 					],
 					"type": {
@@ -34650,7 +34748,7 @@
 							"fileName": "src/with-authentication-required.tsx",
 							"line": 63,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L63"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L63"
 						}
 					],
 					"type": {
@@ -34725,7 +34823,7 @@
 							"fileName": "src/with-authentication-required.tsx",
 							"line": 53,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L53"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L53"
 						}
 					],
 					"type": {
@@ -34779,7 +34877,7 @@
 					"fileName": "src/with-authentication-required.tsx",
 					"line": 35,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-authentication-required.tsx#L35"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/with-authentication-required.tsx#L35"
 				}
 			]
 		},
@@ -35081,7 +35179,7 @@
 							"fileName": "src/auth0-provider.tsx",
 							"line": 70,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L70"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L70"
 						}
 					],
 					"type": {
@@ -35128,7 +35226,7 @@
 							"fileName": "src/auth0-provider.tsx",
 							"line": 76,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L76"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L76"
 						}
 					],
 					"type": {
@@ -35191,7 +35289,7 @@
 							"fileName": "src/auth0-provider.tsx",
 							"line": 65,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L65"
+							"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L65"
 						}
 					],
 					"type": {
@@ -35215,7 +35313,7 @@
 					"fileName": "src/auth0-provider.tsx",
 					"line": 58,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L58"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L58"
 				}
 			],
 			"indexSignatures": [
@@ -35323,7 +35421,7 @@
 					"fileName": "src/auth0-provider.tsx",
 					"line": 155,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L155"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L155"
 				}
 			],
 			"typeParameters": [
@@ -35469,7 +35567,7 @@
 					"fileName": "src/auth0-provider.tsx",
 					"line": 144,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L144"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L144"
 				}
 			],
 			"typeParameters": [
@@ -35535,7 +35633,7 @@
 											"fileName": "src/auth0-provider.tsx",
 											"line": 145,
 											"character": 38,
-											"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L145"
+											"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L145"
 										}
 									],
 									"type": {
@@ -35689,7 +35787,7 @@
 					"fileName": "src/auth0-provider.tsx",
 					"line": 134,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L134"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L134"
 				}
 			],
 			"typeParameters": [
@@ -35767,7 +35865,7 @@
 											"fileName": "src/auth0-provider.tsx",
 											"line": 135,
 											"character": 59,
-											"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L135"
+											"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L135"
 										}
 									],
 									"type": {
@@ -35869,7 +35967,7 @@
 					"fileName": "src/use-auth0-suspense.tsx",
 					"line": 17,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/use-auth0-suspense.tsx#L17"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/use-auth0-suspense.tsx#L17"
 				}
 			],
 			"typeParameters": [
@@ -36508,7 +36606,7 @@
 					"fileName": "src/auth0-provider.tsx",
 					"line": 50,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L50"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-provider.tsx#L50"
 				}
 			],
 			"type": {
@@ -37824,9 +37922,9 @@
 			"sources": [
 				{
 					"fileName": "src/auth0-context.tsx",
-					"line": 663,
+					"line": 670,
 					"character": 6,
-					"url": "https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-context.tsx#L663"
+					"url": "https://github.com/auth0/auth0-react/blob/807c1b3b44cfdeb70a004e09100c74485b99c254/src/auth0-context.tsx#L670"
 				}
 			],
 			"type": {
