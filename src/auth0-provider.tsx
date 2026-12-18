@@ -40,7 +40,10 @@ import { reducer } from './reducer';
 import { initialAuthState, type AuthState } from './auth-state';
 
 /**
- * The account that has been connected during the connect flow.
+ * The account that has been connected during the connect flow. It has the `id`, `connection`,
+ * `access_type` and `created_at` of the connected account, and the `scopes` and `expires_at` when
+ * they are present (both may be absent). It leaves out the `appState` and `response_type` of the
+ * redirect result.
  *
  * @category Reference
  */
@@ -53,8 +56,23 @@ export type ConnectedAccount = Omit<ConnectAccountRedirectResult, 'appState' | '
  * @category Getting Started
  */
 export type AppState = {
+  /**
+   * The path to send the user to after the redirect callback completes. Set it in the `appState`
+   * you pass to `loginWithRedirect` or `connectAccountWithRedirect`. The default `onRedirectCallback`
+   * replaces the current history entry with it, and falls back to the current pathname when it is
+   * not set.
+   */
   returnTo?: string;
+  /**
+   * The account the user connected. It is only set when the redirect was the end of the
+   * connect-account flow, that is when `response_type` is `connect_code`.
+   */
   connectedAccount?: ConnectedAccount;
+  /**
+   * The kind of redirect that was completed: `code` after logging in, `connect_code` after
+   * connecting an account. The provider sets it when it handles the redirect callback, you do
+   * not set it yourself.
+   */
   response_type?: ResponseType;
   [key: string]: any; // eslint-disable-line @typescript-eslint/no-explicit-any
 };
@@ -108,6 +126,9 @@ type Auth0ProviderBaseOptions<TUser extends User = User> = {
  * Options for `Auth0Provider` when configuring Auth0 via `domain` and `clientId`.
  * Use this type when building wrapper components around `Auth0Provider`.
  *
+ * It accepts `domain`, `clientId` and the other `Auth0ClientOptions`, plus `children`, `onRedirectCallback`,
+ * `skipRedirectCallback` and `context`. `client` cannot be set.
+ *
  * @category Getting Started
  */
 export type Auth0ProviderWithConfigOptions<TUser extends User = User> =
@@ -115,6 +136,8 @@ export type Auth0ProviderWithConfigOptions<TUser extends User = User> =
 
 /**
  * Options for `Auth0Provider` when supplying a pre-configured `Auth0Client` instance.
+ *
+ * It accepts `client`, plus `children`, `onRedirectCallback`, `skipRedirectCallback` and `context`.
  *
  * @category Getting Started
  */
@@ -209,6 +232,10 @@ const createInitDeferred = (): InitDeferred => {
  * `'use client'` directive), so in a Next.js App Router app you can import and render
  * `Auth0Provider` directly from a Server Component such as `app/layout.tsx`.
  * Components that call hooks like `useAuth0` must still be Client Components.
+ *
+ * @typeParam TUser - The type of the user object. It must extend `User` and defaults to `User`.
+ * @param opts - The provider options: either `domain` and `clientId` (plus any other `Auth0ClientOptions`) or a pre-configured `client`, and optionally `children`, `onRedirectCallback`, `skipRedirectCallback` and `context`.
+ * @returns The context provider element that renders `children`.
  *
  * @category Getting Started
  */

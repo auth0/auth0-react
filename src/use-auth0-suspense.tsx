@@ -8,7 +8,7 @@ import { User } from '@auth0/auth0-spa-js';
 import Auth0Context, { Auth0ContextInterface } from './auth0-context';
 
 /**
- * The value returned by `useAuth0Suspense`: the full `useAuth0` interface minus
+ * The value returned by `useAuth0Suspense`: the full {@link Auth0ContextInterface} minus
  * `isLoading` and the internal `_initPromise`. `error` is
  * retained for post-init failures such as `loginWithPopup`.
  *
@@ -40,7 +40,9 @@ export type Auth0SuspenseContextInterface<TUser extends User = User> = Omit<
  * means, the session is re-checked once; retrying the Error Boundary then
  * renders if that check succeeded, or throws again if it did not.
  *
- * TUser is an optional type param to provide a type to the `user` field.
+ * @typeParam TUser - The type of the `user` field. It defaults to `User`.
+ * @param context - The context to read from. Pass the context of the `Auth0Provider` that this component needs, which is only necessary when that provider was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
+ * @returns The auth state and methods of the `Auth0Provider` for that context, available once initialization has completed.
  *
  * @category Hooks & HOCs
  */

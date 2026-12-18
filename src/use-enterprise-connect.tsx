@@ -45,6 +45,9 @@ export interface UseEnterpriseConnect {
  * only the email domain. `loginWithSSO` is sugar over `loginWithRedirect`
  * that sets `login_hint` to the provided email.
  *
+ * @param context - The context to read from. Pass the context of the `Auth0Provider` that this component needs, which is only necessary when that provider was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
+ * @returns The `isFederatedDomain` and `loginWithSSO` functions.
+ *
  * @category Hooks & HOCs
  */
 const useEnterpriseConnect = (

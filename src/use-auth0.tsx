@@ -19,7 +19,9 @@ import Auth0Context, { Auth0ContextInterface } from './auth0-context';
  * {@link Auth0ContextInterface.anonymous | anonymous}. See that interface for
  * the full set of members.
  *
- * TUser is an optional type param to provide a type to the `user` field.
+ * @typeParam TUser - The type of the `user` field. It defaults to `User`.
+ * @param context - The context to read from. Pass the context of the `Auth0Provider` that this component needs, which is only necessary when that provider was given a `context` option, for example when you use multiple `Auth0Provider`s. Without it the default `Auth0Context` is read.
+ * @returns The auth state and methods of the `Auth0Provider` for that context.
  *
  * @category Hooks & HOCs
  */
