@@ -11,10 +11,13 @@
 <li><a href="" aria-current="page">ConnectedAccount</a></li></ul>
 <h1>Type Alias ConnectedAccount</h1></div>
 <div class="tsd-signature"><span class="tsd-kind-type-alias">ConnectedAccount</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Omit</span><span class="tsd-signature-symbol">&lt;</span><br/>    <a href="ConnectAccountRedirectResult.html" class="tsd-signature-type tsd-kind-type-alias">ConnectAccountRedirectResult</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-type">&quot;appState&quot;</span><br/>    <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">&quot;response_type&quot;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">&gt;</span></div>
-<div class="tsd-comment tsd-typography"><p>The account that has been connected during the connect flow.</p>
+<div class="tsd-comment tsd-typography"><p>The account that has been connected during the connect flow. It has the <code>id</code>, <code>connection</code>,
+<code>access_type</code> and <code>created_at</code> of the connected account, and the <code>scopes</code> and <code>expires_at</code> when
+they are present (both may be absent). It leaves out the <code>appState</code> and <code>response_type</code> of the
+redirect result.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/fe31e5a90530c73dea29ccb3888286752138fc31/src/auth0-provider.tsx#L47">src/auth0-provider.tsx:47</a></li></ul></aside></div>
+<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/auth0-provider.tsx#L50">src/auth0-provider.tsx:50</a></li></ul></aside></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

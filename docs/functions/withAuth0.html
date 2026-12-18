@@ -20,20 +20,27 @@
 
 <p>Wrap your class components in this Higher Order Component to give them access to the Auth0Context.</p>
 <p>Providing a context as the second argument allows you to configure the Auth0Provider the Auth0Context
-should come from f you have multiple within your application.</p>
+should come from if you have multiple within your application.</p>
 </div>
 <section class="tsd-panel">
 <h4>Type Parameters</h4>
 <ul class="tsd-type-parameter-list">
-<li><span id="withauth0p"><span class="tsd-kind-type-parameter">P</span> <span class="tsd-signature-keyword">extends</span> <a href="../interfaces/WithAuth0Props.html" class="tsd-signature-type tsd-kind-interface">WithAuth0Props</a></span></li></ul></section>
+<li><span id="withauth0p"><span class="tsd-kind-type-parameter">P</span> <span class="tsd-signature-keyword">extends</span> <a href="../interfaces/WithAuth0Props.html" class="tsd-signature-type tsd-kind-interface">WithAuth0Props</a></span>
+<div class="tsd-comment tsd-typography"><p>The props of the wrapped component. They must include <a href="../interfaces/WithAuth0Props.html" class="tsd-kind-interface">WithAuth0Props</a>.</p>
+</div></li></ul></section>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">Component</span>: <span class="tsd-signature-type">ComponentType</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#withauth0p">P</a><span class="tsd-signature-symbol">&gt;</span></span></li>
-<li><span><span class="tsd-kind-parameter">context</span>: <span class="tsd-signature-type">Context</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/Auth0ContextInterface.html" class="tsd-signature-type tsd-kind-interface">Auth0ContextInterface</a><span class="tsd-signature-symbol">&lt;</span><a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> = Auth0Context</span></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">ComponentType</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Omit</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#withauth0p">P</a><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">&quot;auth0&quot;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<li><span><span class="tsd-kind-parameter">Component</span>: <span class="tsd-signature-type">ComponentType</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#withauth0p">P</a><span class="tsd-signature-symbol">&gt;</span></span>
+<div class="tsd-comment tsd-typography"><p>The class component to wrap.</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">context</span>: <span class="tsd-signature-type">Context</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/Auth0ContextInterface.html" class="tsd-signature-type tsd-kind-interface">Auth0ContextInterface</a><span class="tsd-signature-symbol">&lt;</span><a href="../classes/User.html" class="tsd-signature-type tsd-kind-class">User</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> = Auth0Context</span></span>
+<div class="tsd-comment tsd-typography"><p>The context to read from. Pass the context of the <code>Auth0Provider</code> that the component needs, which is only necessary when that provider was given a <code>context</code> option, for example when you use multiple <code>Auth0Provider</code>s. Without it the default <code>Auth0Context</code> is read.</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">ComponentType</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Omit</span><span class="tsd-signature-symbol">&lt;</span><a class="tsd-signature-type tsd-kind-type-parameter" href="#withauth0p">P</a><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">&quot;auth0&quot;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></h4><p>A component that renders <code>Component</code> with the <code>auth0</code> prop, and without that prop in its own props type.</p>
+<aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/fe31e5a90530c73dea29ccb3888286752138fc31/src/with-auth0.tsx#L33">src/with-auth0.tsx:33</a></li></ul></aside></div></li></ul></section></div>
+<li>Defined in <a href="https://github.com/auth0/auth0-react/blob/4c49aa7fc0d3918659f23c9269806782837d72b9/src/with-auth0.tsx#L39">src/with-auth0.tsx:39</a></li></ul></aside></div></li></ul></section></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
