@@ -9,6 +9,8 @@
 **Changed**
 - docs: improve JSDoc for hooks, HOCs, Auth0Provider and error types [\#1332](https://github.com/auth0/auth0-react/pull/1332) ([cschetan77](https://github.com/cschetan77))
 
+**Note:** an empty, missing or malformed `domain` now throws when the client is created, instead of failing on the first request.
+
 ## [v2.31.0](https://github.com/auth0/auth0-react/tree/v2.31.0) (2026-12-01)
 [Full Changelog](https://github.com/auth0/auth0-react/compare/v2.30.0...v2.31.0)
 
