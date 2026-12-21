@@ -14,7 +14,8 @@
   ],
   "files": [
     "src",
-    "dist"
+    "dist",
+    "skills"
   ],
   "main": "dist/auth0-react.cjs.js",
   "types": "dist/index.d.ts",
