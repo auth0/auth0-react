@@ -31,6 +31,7 @@ auth0-react/
 │   ├── gatsby-app/                    # Gatsby example
 │   ├── nextjs-app/                    # Next.js example
 │   └── users-api/                     # Express API used by examples
+├── skills/                            # Agent skills, one folder per feature, each with a SKILL.md
 ├── cypress/                           # E2E smoke tests
 ├── docs/                              # TypeDoc-generated API output (do not edit manually)
 ├── .github/                           # CI workflows and reusable actions
@@ -53,6 +54,7 @@ auth0-react/
 - When adding a **new outbound request path to Auth0**, route it through the existing `client` instance (`Auth0Client` created in `Auth0Provider`) — it carries `auth0Client: { name: 'auth0-react', version }` (see `src/auth0-provider.tsx`) which causes `@auth0/auth0-spa-js` to include the `Auth0-Client` identification header on every request; never create a separate `Auth0Client` or raw HTTP client for a new auth flow
 - Keep `.version` and `package.json` `"version"` in sync — `.version` is the version source of truth used during builds
 - Update `README.md` and `EXAMPLES.md` in the same PR when changing the public API, configuration options, or supported integration patterns; update affected `examples/` sample apps too
+- Update the matching `skills/<feature>/SKILL.md` in the same PR when a change alters how a feature that has a skill behaves or is used (API, options, defaults, errors, minimum version) — see [references/docs-update.md](references/docs-update.md)
 
 ### ⚠️ Ask First
 
@@ -123,6 +125,6 @@ See [references/pitfalls.md](references/pitfalls.md) for auth0-react-specific go
 
 ## Docs Update Rules
 
-> A PR that adds or changes public API, configuration, or integration patterns is **not complete** until the relevant docs are updated in the same PR.
+> A PR that adds or changes public API, configuration, integration patterns, or the behaviour of a feature that has a skill is **not complete** until the relevant docs, including `skills/`, are updated in the same PR.
 
-See [references/docs-update.md](references/docs-update.md) for the tracked-docs inventory and code-to-docs mapping. Read when changing public API or integration patterns.
+See [references/docs-update.md](references/docs-update.md) for the tracked-docs inventory and code-to-docs mapping. Read when changing public API, integration patterns, or a feature that has a skill.
