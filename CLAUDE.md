@@ -31,7 +31,7 @@ auth0-react/
 │   ├── gatsby-app/                    # Gatsby example
 │   ├── nextjs-app/                    # Next.js example
 │   └── users-api/                     # Express API used by examples
-├── skills/                            # Agent skills, one folder per feature, each with a SKILL.md
+├── skills/                            # Agent skills, one folder per feature (e.g. mfa, organizations), each with a SKILL.md
 ├── cypress/                           # E2E smoke tests
 ├── docs/                              # TypeDoc-generated API output (do not edit manually)
 ├── .github/                           # CI workflows and reusable actions
